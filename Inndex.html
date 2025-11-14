@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lectura del Contexto Educativo - Protocolo de Observación</title>
+    
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Lectura del Contexto Educativo</h1>
+        <h2 style="text-align: center; color: #764ba2;">Protocolo de Observación Investigativa</h2>
+        
+        <div class="intro">
+            <h3>📋 Datos de la Observación - Gimnasio Universitario</h3>
+            <p><strong>Fecha de observación:</strong> 9/09/2025</p>
+            <p><strong>Horario:</strong> 3:30 PM - 4:00 PM</p>
+            <p><strong>Lugar:</strong> Gimnasio Universidad de Córdoba</p>
+            <p><strong>Objetivo:</strong> Analizar las dinámicas sociales, académicas y culturales, identificando patrones de interacción, uso del espacio y factores que influyen en el ambiente educativo.</p>
+        </div>
+
+        <!-- SECCIÓN 1: ANÁLISIS SECUENCIAL -->
+        <div class="seccion">
+            <h2>1️⃣ Análisis Secuencial de Interacciones Sociales</h2>
+            <p><strong>Contexto de observación:</strong> Evaluación sistemática de las dinámicas comunicativas en el espacio deportivo.</p>
+            
+            <div class="codigo">
+// ESTRUCTURA SECUENCIAL
+// Paso 1: Observar comunicación
+// Paso 2: Identificar colaboración
+// Paso 3: Analizar interacciones docente-estudiante
+// Paso 4: Detectar conflictos
+            </div>
+            
+            <button onclick="analizarInteracciones()">Analizar Interacciones Sociales</button>
+            <div class="resultado" id="resultInteracciones"></div>
+            
+            <div class="info-box">
+                <strong>💡 Hallazgo:</strong> La comunicación es natural y afectiva. El espacio funciona como pasatiempo que beneficia psicológica y físicamente a los estudiantes.
+            </div>
+        </div>
+
+        <!-- SECCIÓN 2: EVALUACIÓN CONDICIONAL -->
+        <div class="seccion">
+            <h2>2️⃣ Evaluación Condicional del Uso del Espacio</h2>
+            <p><strong>Contexto:</strong> Determinar la idoneidad del espacio según múltiples criterios de evaluación.</p>
+            
+            <h3>Evaluar Criterios del Espacio</h3>
+            <label>Tamaño del espacio:</label>
+            <select id="tamanoEspacio">
+                <option value="">Seleccione...</option>
+                <option value="adecuado">Adecuado</option>
+                <option value="limitado">Limitado</option>
+                <option value="insuficiente">Insuficiente</option>
+            </select>
+            
+            <label>Condiciones ambientales (temperatura, ventilación):</label>
+            <select id="condicionesAmbientales">
+                <option value="">Seleccione...</option>
+                <option value="optimas">Óptimas</option>
+                <option value="regulares">Regulares</option>
+                <option value="deficientes">Deficientes</option>
+            </select>
+            
+            <label>Estado de los equipos:</label>
+            <select id="estadoEquipos">
+                <option value="">Seleccione...</option>
+                <option value="excelente">Excelente</option>
+                <option value="bueno">Bueno</option>
+                <option value="deteriorado">Deteriorado</option>
+            </select>
+            
+            <label>Nivel de convivencia observado:</label>
+            <select id="convivencia">
+                <option value="">Seleccione...</option>
+                <option value="excelente">Excelente - Sin conflictos</option>
+                <option value="buena">Buena - Conflictos menores</option>
+                <option value="problematica">Problemática - Conflictos frecuentes</option>
+            </select>
+            
+            <div class="codigo">
+// ESTRUCTURA CONDICIONAL (if-else)
+if (tamano === "insuficiente" || ambiente === "deficiente") {
+    return "Requiere intervención urgente";
+} else if (equipos === "deteriorado") {
+    return "Necesita mantenimiento";
+} else {
+    return "Condiciones aceptables";
+}
+            </div>
+            
+            <button onclick="evaluarEspacio()">Evaluar Espacio</button>
+            <div class="resultado" id="resultEvaluacion"></div>
+            
+            <div class="info-box">
+                <strong>💡 Hallazgo observado:</strong> El espacio es pequeño para la demanda, temperatura elevada afecta la actividad, pero existe excelente convivencia y armonía entre usuarios.
+            </div>
+        </div>
+
+        <!-- SECCIÓN 3: ITERACIÓN DE ASPECTOS -->
+        <div class="seccion">
+            <h2>3️⃣ Iteración de Aspectos Observados</h2>
+            <p><strong>Contexto:</strong> Generar listado sistemático de todos los criterios evaluados en la observación.</p>
+            
+            <label>Número de criterios a analizar:</label>
+            <input type="number" id="numCriterios" min="1" max="10" value="4" placeholder="Cantidad de criterios (1-10)">
+            
+            <div class="codigo">
+// ESTRUCTURA ITERATIVA (for)
+for (let i = 0; i < criterios.length; i++) {
+    analizar(criterios[i]);
+    registrar(observaciones[i]);
+}
+            </div>
+            
+            <button onclick="generarAnalisisCriterios()">Generar Análisis Iterativo</button>
+            <div class="resultado" id="resultIteracion"></div>
+            
+            <div class="info-box">
+                <strong>💡 Aplicación:</strong> La iteración permite revisar sistemáticamente cada aspecto del protocolo de observación sin omitir ningún criterio.
+            </div>
+        </div>
+
+        <!-- SECCIÓN 4: ARRAYS DE HALLAZGOS -->
+        <div class="seccion">
+            <h2>4️⃣ Organización de Hallazgos con Arrays</h2>
+            <p><strong>Contexto:</strong> Clasificar y analizar todos los hallazgos positivos y problemáticos identificados.</p>
+            
+            <div class="codigo">
+// ARRAYS DE DATOS
+let aspectosPositivos = [
+    "Comunicación natural y afectiva",
+    "Unidad y armonía entre usuarios",
+    "Colaboración y compañerismo"
+];
+
+let problemas = [
+    "Espacio insuficiente",
+    "Temperatura elevada",
+    "Equipos deteriorados"
+];
+            </div>
+            
+            <button onclick="analizarHallazgos()">Analizar Hallazgos (Arrays)</button>
+            <div class="resultado" id="resultArrays"></div>
+            
+            <div class="info-box">
+                <strong>💡 Hallazgos reales:</strong> Se identificaron múltiples aspectos positivos (armonía, colaboración) y problemas estructurales (espacio limitado, equipos deteriorados).
+            </div>
+        </div>
+
+        <!-- SECCIÓN 5: BÚSQUEDA DE INFORMACIÓN -->
+        <div class="seccion">
+            <h2>5️⃣ Búsqueda de Información Específica</h2>
+            <p><strong>Contexto:</strong> Localizar datos específicos dentro del protocolo de observación.</p>
+            
+            <label>Buscar aspecto en la observación:</label>
+            <input type="text" id="busqueda" placeholder="Ej: colaboración, temperatura, equipos, convivencia">
+            
+            <div class="codigo">
+// ALGORITMO DE BÚSQUEDA SECUENCIAL
+function buscarEnObservacion(termino) {
+    for (let i = 0; i < observaciones.length; i++) {
+        if (observaciones[i].includes(termino)) {
+            return observaciones[i];
+        }
+    }
+    return null;
+}
+            </div>
+            
+            <button onclick="buscarAspecto()">Buscar en Observación</button>
+            <div class="resultado" id="resultBusqueda"></div>
+        </div>
+
+        <!-- SECCIÓN 6: ORDENAMIENTO DE PRIORIDADES -->
+        <div class="seccion">
+            <h2>6️⃣ Ordenamiento de Prioridades de Mejora</h2>
+            <p><strong>Contexto:</strong> Ordenar las sugerencias de mejora según su nivel de urgencia.</p>
+            
+            <label>Ordenar sugerencias por:</label>
+            <select id="criterioOrden">
+                <option value="urgencia">Urgencia (más urgente primero)</option>
+                <option value="impacto">Impacto (mayor impacto primero)</option>
+                <option value="costo">Costo (menor costo primero)</option>
+            </select>
+            
+            <div class="codigo">
+// ALGORITMO DE ORDENAMIENTO
+sugerencias.sort((a, b) => {
+    return b.prioridad - a.prioridad;
+});
+            </div>
+            
+            <button onclick="ordenarSugerencias()">Ordenar Sugerencias</button>
+            <div class="resultado" id="resultOrden"></div>
+            
+            <div class="info-box">
+                <strong>💡 Sugerencias reales identificadas:</strong> Ampliar infraestructura, mejorar ventilación, realizar mantenimiento de equipos, diseñar horarios flexibles.
+            </div>
+        </div>
+    </div>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

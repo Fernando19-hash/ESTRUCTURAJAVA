@@ -1,0 +1,327 @@
+/* styles.css - Estilos para Protocolo de Observación */
+
+/* Reset y estilos base */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Encabezados */
+h1 {
+    color: #667eea;
+    text-align: center;
+    border-bottom: 4px solid #667eea;
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #764ba2;
+    margin-top: 0;
+}
+
+h3 {
+    color: #667eea;
+    margin-top: 20px;
+}
+
+/* Sección de introducción */
+.intro {
+    background: #f0f4ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    border-left: 5px solid #667eea;
+}
+
+.intro p {
+    margin: 8px 0;
+}
+
+/* Secciones de contenido */
+.seccion {
+    background: #f9f9f9;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 10px;
+    border-left: 5px solid #764ba2;
+}
+
+/* Formularios */
+label {
+    display: block;
+    font-weight: 600;
+    color: #333;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+/* Botones */
+button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 10px 5px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Área de resultados */
+.resultado {
+    background: white;
+    border: 3px solid #667eea;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    min-height: 80px;
+}
+
+/* Items individuales */
+.item {
+    background: #f0f4ff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+}
+
+.item.positivo {
+    border-left-color: #4caf50;
+    background: #f1f8f4;
+}
+
+.item.problema {
+    border-left-color: #ff9800;
+    background: #fff8f0;
+}
+
+/* Bloques de código */
+.codigo {
+    background: #2d2d2d;
+    color: #a8e063;
+    padding: 15px;
+    border-radius: 8px;
+    font-family: 'Courier New', monospace;
+    margin: 15px 0;
+    overflow-x: auto;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Cuadros informativos */
+.info-box {
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.info-box strong {
+    color: #856404;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f5f5f5;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Badges (etiquetas) */
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 5px;
+}
+
+.badge-positivo {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-problema {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-critico {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Elementos destacados */
+strong {
+    color: #333;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #e0e0e0;
+    margin: 20px 0;
+}
+
+/* Párrafos */
+p {
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Enlaces de lista */
+ul {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+li {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+/* Responsividad para dispositivos móviles */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 20px;
+    }
+    
+    .seccion {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 1.8em;
+    }
+    
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    table {
+        font-size: 14px;
+    }
+    
+    th, td {
+        padding: 8px;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.seccion {
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* Efectos de enfoque */
+input:invalid {
+    border-color: #ff9800;
+}
+
+input:valid {
+    border-color: #4caf50;
+}
+
+/* Scrollbar personalizado */
+.codigo::-webkit-scrollbar {
+    height: 8px;
+}
+
+.codigo::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+.codigo::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 4px;
+}
+
+.codigo::-webkit-scrollbar-thumb:hover {
+    background: #764ba2;
+}
